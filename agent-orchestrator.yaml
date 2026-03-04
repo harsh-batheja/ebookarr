@@ -1,0 +1,16 @@
+dataDir: ~/.agent-orchestrator
+worktreeDir: ~/.worktrees
+port: 3000
+defaults:
+  runtime: tmux
+  agent: opencode
+  workspace: worktree
+  notifiers:
+    - desktop
+projects:
+  ebookarr:
+    name: ebookarr
+    sessionPrefix: ebo
+    repo: ""
+    path: ~/ebookarr
+    defaultBranch: main
